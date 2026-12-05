@@ -50,7 +50,7 @@ public class CharacterManager : MonoBehaviour
         PlayerPrefs.SetInt(CHARACTER_KEY, index);
         PlayerPrefs.Save();
 
-        SceneManager.LoadScene(":LEVLE");
+        SceneManager.LoadScene("Tutorial");
     }
 
     // Load saved character

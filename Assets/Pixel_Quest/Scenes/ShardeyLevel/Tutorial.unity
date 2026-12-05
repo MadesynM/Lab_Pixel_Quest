@@ -3433,6 +3433,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1542520054072039295, guid: 6cd1e37985136d54f8afe50fb016af00, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 3057569980697623691, guid: 6cd1e37985136d54f8afe50fb016af00, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8991744300155228283, guid: 6cd1e37985136d54f8afe50fb016af00, type: 3}
       propertyPath: healthBar
       value: 
