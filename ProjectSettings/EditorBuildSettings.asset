@@ -26,4 +26,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Pixel_Quest/Scenes/ShardeyLevel/Tutorialpt2.unity
     guid: bc4feaeb477dbbe449522d0cbb4897a8
+  - enabled: 1
+    path: Assets/Pixel_Quest/Scenes/ShardeyLevel/Level1.unity
+    guid: 6b5990232231a8e448d8c217c6c02f3c
   m_configObjects: {}
